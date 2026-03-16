@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+}
+.nav{
+    height: 10%;
+    width: 100%;
+    background-color: rgb(115, 154, 238);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 55px;
+}
+.nav h1{
+    font-family: Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 35px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: black;
+    font-family: Helvetica, sans-serif;
+    padding-left: 8px;
+    padding-right: 20px;
+    font-size: larger;
+}
+.img{
+    height: 250px;
+    width: 600px;
+    border: 15px solid #DDDDDD;
+}
+
+.main{
+    height: 89.48%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 120px;
+  …
